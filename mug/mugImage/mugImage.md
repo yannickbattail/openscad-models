@@ -44,7 +44,7 @@ Prefer ABS to PLA (PETG ... I don't know), because PLA will crack (and the glass
 
 ## Sources
 
-sources: https://github.com/yannickbattail/openscad-models/tree/main/mug/ugImage.
+sources: https://github.com/yannickbattail/openscad-models/tree/main/mug/mugImage
 
 mountain https://www.thingiverse.com/thing:5673235
 

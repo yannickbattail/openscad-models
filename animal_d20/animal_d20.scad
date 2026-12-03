@@ -1,5 +1,5 @@
 // animal
-part = 13; // [0:Damagetypes-Acid, 1:Damagetypes-Bludgeoning, 2:Damagetypes-Cold, 3:Damagetypes-Fire, 4:Damagetypes-Force, 5:Damagetypes-Lightning, 6:Damagetypes-Necrotic, 7:Damagetypes-Piercing, 8:Damagetypes-Poison, 9:Damagetypes-Psychic, 10:Damagetypes-Radiant, 11:Damagetypes-Slashing, 12:Damagetypes-Thunder, 13:VoxelHeart1_hull]
+part = 13; // [0:Damagetypes-Acid, 1:Damagetypes-Bludgeoning, 2:Damagetypes-Cold, 3:Damagetypes-Fire, 4:Damagetypes-Force, 5:Damagetypes-Lightning, 6:Damagetypes-Necrotic, 7:Damagetypes-Piercing, 8:Damagetypes-Poison, 9:Damagetypes-Psychic, 10:Damagetypes-Radiant, 11:Damagetypes-Slashing, 12:Damagetypes-Thunder, 13:VoxelHeart1_hull, 14:WizardCat]
 // fixation bars diameter
 fixation_diameter = 4;
 // The diameter of the edge
@@ -36,6 +36,7 @@ face_4 = "4";
 face_5 = "5";
 // text on face 6
 face_6 = "6";
+
 
 /* [Animation] */
 // rotating animation

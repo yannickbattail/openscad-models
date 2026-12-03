@@ -1,7 +1,5 @@
 #!/bin/bash
 
-mosaicLines=2
-mosaicColumns=2
 parallelJobs=2
 if command -v nproc >/dev/null 2>&1; then # check if the command nproc exists
   parallelJobs=$(nproc --ignore=2)
@@ -12,7 +10,7 @@ fi
 
 echo "use ${parallelJobs} parallel jobs"
 
-npx openscad-generate@latest generate --mosaicFormat ${mosaicColumns},${mosaicLines} --parallelJobs $parallelJobs --configFile animal_d20.yaml ./animal_d20.scad
+npx openscad-generate@latest generate --parallelJobs $parallelJobs --configFile animal_d20.yaml ./animal_d20.scad
 status=$?
 
 # Notify user about the result

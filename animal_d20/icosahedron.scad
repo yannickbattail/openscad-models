@@ -16,7 +16,7 @@ fontSize = 0.4; // [0.4:0.2:3]
 polyhedraDisplayMode = "wireframe"; // [enumerated, wireframe, solid]
 
 //radius=0.1; // [0.01:0.01:0.2]
-//radiusFix=0.04; // [0.01:0.01:0.2]
+radiusFix=0.04; // [0.01:0.01:0.2]
 
 diagonals = true;
 

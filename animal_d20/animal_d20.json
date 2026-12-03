@@ -42,6 +42,9 @@
         },
         "VoxelHeart1_hull": {
             "part": "13"
+        },
+        "WizardCat": {
+            "part": "14"
         }
     }
 }

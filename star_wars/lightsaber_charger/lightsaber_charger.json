@@ -1,0 +1,15 @@
+{
+    "fileFormatVersion": "1",
+    "parameterSets": {
+        "all_20": {
+            "part": "all"
+        },
+        "ball_50": "",
+        "stick_50": "",
+        "New set 1": {
+            "$fn": "100",
+            "animation_rotation": "false",
+            "part": "all"
+        }
+    }
+}

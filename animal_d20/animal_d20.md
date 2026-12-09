@@ -18,6 +18,7 @@ Don't forget to post a make.
 ## models
 
 - heart : https://github.com/yannickbattail/openscad-models/tree/main/VoxelHeart
+- WizardCat: https://makerworld.com/en/models/2100560-wizard-cat#profileId-2271554
 - D&D Damagetypes: https://www.thingiverse.com/thing:6847860
 
 ## How to print it

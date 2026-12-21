@@ -1,44 +1,57 @@
-# Tonneau mug, upcycling nutella glass
+# mugTonneau
 
-Tonneau mug that uses nutella glass (200g size).
+Description of mugTonneau sample openscad model inspired from the openscad logo.
 
-If you pour hot beverage in the glass when it cools down it may be stuck in the mug, so put hot water in it to detach it
+SEARCH FOR ??? AND COMPLETE THE DOC
 
-## UPDATE
+## Updates
 
-- v1: initial version with block
+- v1: 1st design
+
+## How to print it
+
+Material: PLA, ABS ??? color ???
+
+Parts:
+- `all`: support Yes/No, rotate 180° color: yellow ???
+- `ball`: support Yes/No, rotate 0° color: blue ???
+- `stick`: support Yes/No, rotate 0° color: red ???
+
+Other slicer options
+- infill: 20% ???
+- vase mode (Spiral): No ???
+- ...
 
 ## Customizable variables
 
-- `nutellaGlassScale`: nutella glass scale: grow nutella glass to better fit in
-- `numberOfBlock`: Number of block
-- `debug`: cut the mug in quarter and display the nutella glass
+- `part`: default "all", part to generate: all, ball, stick
+- `size`: default 50, size of the model
+- `$fn`: resolution
 
 ## Sources
 
 tonneau: https://www.thingiverse.com/thing:703127
 
-here: https://github.com/yannickbattail/openscad-models/tree/main/mug/ugTonneau.
+Sources available [here](https://github.com/.../...) ???
 
 ## Generate
 
 Command to generate for all the presets: png image, webp animation, 3mf 3D model and mosaic of all the presets
 
 ```bash
-npx openscad-generate@latest generate --outFormats png,webp,3mf --mosaicFormat 2,1 --configFile ../globalConfig.yaml ./mugTonneau.scad
+npx openscad-generate@latest generate --mosaicFormat 2,2 --configFile mugTonneau.yaml ./mugTonneau.scad
 ```
 
-You can add the option `--parallelJobs 7` before the .scad file to generate in parallel. (optimal number is your CPU
-number of cores minus 1)
+You can add the option `--parallelJobs 7` before the .scad file to generate in parallel. (optimal number is your CPU number of cores minus 1)
 
 Doc of [openscad-generate](https://github.com/yannickbattail/openscad-generate)
+
+## Other interesting designs
+
+- [something](https://www.thingiverse.com/thing:0000000) ???
 
 ## License
 
 [GPL](https://www.gnu.org/licenses/gpl-3.0.html)
 
 [CC BY](https://creativecommons.org/licenses/by/4.0/)
-
-## keywords
-
-mug, Coffee_Mug, coffee_mugs, Mug_holder, cup, coffee_cup, cup_holder, upcycling, tonneau, barrel, nutella, openscad, customizable, customizer

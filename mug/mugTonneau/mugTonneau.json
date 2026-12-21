@@ -1,11 +1,17 @@
 {
   "fileFormatVersion": "1",
   "parameterSets": {
-    "mug_tonneau_noBlock": {
-      "numberOfBlock": "0"
+    "First_Name": {
+      "texte": "First Name",
+      "text_boldness": 0,
+      "font_size": 20,
+      "font_type": "Times New Roman:style=Bold Italic"
     },
-    "mug_tonneau_6blocks": {
-      "numberOfBlock": "6"
+    "Prenom": {
+      "texte": "Prénom",
+      "text_boldness": 0.6,
+      "font_size": 18,
+      "font_type": "Ecolier\\_court:style=Regular"
     }
   }
 }
